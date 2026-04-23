@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolia</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f7fb;
+      color: #222;
+    }
+    .hero {
+      background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 2.6rem;
+    }
+    .hero p {
+      margin: 0;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.5rem;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .project-item {
+      background: #f8f9ff;
+      border-radius: 10px;
+      padding: 18px;
+      border: 1px solid #e3e7f3;
+    }
+    .project-item h3 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+    }
+    .project-item p {
+      margin: 0;
+      line-height: 1.5;
+      color: #4a4a4a;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .contact span {
+      background: #182848;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Portfolia</h1>
+    <p>Simple portfolio site showcasing projects, skills, and contact details. Built with clean HTML and inline CSS for a lightweight presentation.</p>
+  </section>
+  <main class="container">
+    <section class="card">
+      <h2>About Me</h2>
+      <p>I am a creative developer with a passion for building responsive, modern websites. I enjoy turning ideas into polished digital experiences with clean layout, strong typography, and attention to detail.</p>
+    </section>
+    <section class="card">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project-item">
+          <h3>Portfolio Site</h3>
+          <p>A lightweight personal portfolio built with HTML and CSS to highlight projects and skills.</p>
+        </article>
+        <article class="project-item">
+          <h3>Landing Page</h3>
+          <p>A marketing landing page designed for conversion with a modern hero section and clear call to action.</p>
+        </article>
+        <article class="project-item">
+          <h3>Blog Layout</h3>
+          <p>A readable blog layout with responsive cards and minimal styling for fast loading on all devices.</p>
+        </article>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Contact</h2>
+      <div class="contact">
+        <span>Email: hello@example.com</span>
+        <span>Phone: (555) 123-4567</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
